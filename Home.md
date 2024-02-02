@@ -4,6 +4,7 @@
 
 * [homepage](https://www.w3.org/community/autoprivacy/)
 * [mailing list](https://lists.w3.org/Public/public-autoprivacy/)
+* Meeting Invite - weekly on Thursdays at [16 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=AutoPrivacy&iso=20240208T16&p1=%3A&ah=1)
 
 ## Recommended reading
 
