@@ -9,4 +9,6 @@
 ## Recommended reading
 
 * [W3C Spatial Data on the Web WG publications](https://www.w3.org/TR/?filter-tr-name=spatial)
+* [NJ law requiring dealers to offer purge of private information](https://pub.njleg.state.nj.us/Bills/2022/A5000/4723_R2.PDF)
+* [Qualcomm Automotive Positioning Solutinos](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/gnss_product_brief_final_0.pdf)
 
