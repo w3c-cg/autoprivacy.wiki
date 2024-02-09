@@ -1,14 +1,14 @@
 2024-02-08
 * Administrivia
   * Need to select chairs, Ted filling in initially. We should have two or more for better coverage
-** Differences between a W3C Working Group and Community Group
+  * Differences between a W3C Working Group and Community Group
 * Potential deliverables / scope for the group
-** Guidelines, leveraging existing (eg Spatial Data on the Web) where applicable with additional automotive perspective
+  * Guidelines, leveraging existing (eg Spatial Data on the Web) where applicable with additional automotive perspective
 * Focus Areas
-** Data ownership - who owns the data? OEM, owner, operator, passenger?
-** Erecting silos
-*** OEMs are creating silos, islands with lack of consistent data models, interfaces, consistent individual profile (eg Decentralized ID), permissions, sticky policy etc stifling interoperability and robust data exchanges
-*** Collected data not being protected, susceptible to breaches and massive exfiltration could result if hefty (EU, elsewhere) regulator fines
+  * Data ownership - who owns the data? OEM, owner, operator, passenger?
+  * Erecting silos
+    * OEMs are creating silos, islands with lack of consistent data models, interfaces, consistent individual profile (eg Decentralized ID), permissions, sticky policy etc stifling interoperability and robust data exchanges
+    * Collected data not being protected, susceptible to breaches and massive exfiltration could result if hefty (EU, elsewhere) regulator fines
 **** Solutions like proxy re-encryption need to be considered although the complexity/cost of establishing a deterrent for adoption - strong business argument needs to be made on liability 
 ** User experience
 *** Clear, concise GDPR compliant consent management UI
