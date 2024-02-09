@@ -1,6 +1,6 @@
 2024-02-08
 * Administrivia
-** Need to select chairs, Ted filling in initially. We should have two or more for better coverage
+ * Need to select chairs, Ted filling in initially. We should have two or more for better coverage
 ** Differences between a W3C Working Group and Community Group
 * Potential deliverables / scope for the group
 ** Guidelines, leveraging existing (eg Spatial Data on the Web) where applicable with additional automotive perspective
