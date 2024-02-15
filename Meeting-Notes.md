@@ -2,10 +2,19 @@
 * Administrivia 
   * Ted filling in as chair, willing to continue or step aside as group prefers. Will send email to group mailing list to choose chairs. Asked Ansgar if he is willing to be a co-chair and described modest time demand.
 * Focus Areas
+  * OEM need to ensure they can do OTA updates to privacy settings to keep pace with changing regulations
+    * Inability should result in deprecation of data collection even though it means reduction of user services/features - may be complicated legally - see section 5 of FTC act
   * Client (smartphone and/or online profile) application can have preferred privacy settings. This can be used for shared vehicles, rental, personal etc. paired through wifi, bluetooth, usb or the web
-    * If there are multiple parties in the vehicle with conflicting policies, which prevails? (most restrictive/minimalistic, how to determine? or only allow one to be paired)
+    * Does this exist in browsers? - ask Nick D, Rigo W
+      * Opt out is limited GlobalPrivacyControl.org - only one legally recognized by California, Colorado and EU
+      * More often in browser extensions
+        * Philippe has a prototype to automate opting preferences for website cookies based on history 
+    * Web profile can be shared by individual with eg a rental company and they can send directly to capable vehicle instead of requiring pairing
+    * Develop idea further and present to OEMs for feedback - Ansgar and Ted to reach out to OEM contacts
+    * If there are multiple parties in the vehicle with conflicting policies, which prevails? (most restrictive/minimalistic, how to determine? or only allow one to be paired) - ask Niclas G
       * Streamline pairing, painful and often requires vehicle to be stopped to complete - improve UX
         * Research how to do without incurring risk from promiscuous pairing - leaking of sensitive information could be a result
+        * Similar issue likely exists for IoT - ask Dave R and Kaz A
       * Some OEM already allow multiple devices to pair (wifi presumably not BT) for infotainment purposes
     * OEM often willing to respond to data segregation/deletion requests citing the shared nature so having a clear identifier (not necessarily name of the individual) for the operator (or human in charge of AV for the trip)
     * Colorado department of law and alliance of automotive innovation require opt out for eg advertising
