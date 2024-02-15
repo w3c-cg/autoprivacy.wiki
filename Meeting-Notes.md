@@ -1,3 +1,22 @@
+2024-02-15
+* Administrivia 
+  * Ted filling in as chair, willing to continue or step aside as group prefers. Will send email to group mailing list to choose chairs. Asked Ansgar if he is willing to be a co-chair and described modest time demand.
+* Focus Areas
+  * Client (smartphone and/or online profile) application can have preferred privacy settings. This can be used for shared vehicles, rental, personal etc. paired through wifi, bluetooth, usb or the web
+    * If there are multiple parties in the vehicle with conflicting policies, which prevails? (most restrictive/minimalistic, how to determine? or only allow one to be paired)
+      * Streamline pairing, painful and often requires vehicle to be stopped to complete - improve UX
+        * Research how to do without incurring risk from promiscuous pairing - leaking of sensitive information could be a result
+      * Some OEM already allow multiple devices to pair (wifi presumably not BT) for infotainment purposes
+    * OEM often willing to respond to data segregation/deletion requests citing the shared nature so having a clear identifier (not necessarily name of the individual) for the operator (or human in charge of AV for the trip)
+    * Colorado department of law and alliance of automotive innovation require opt out for eg advertising
+    * Can be applicable to passenger in ride share situation
+    * Would require uniform adoption across OEM (or enough initially to persuade the others to add similar to ABS)
+    * Web interface should be required as well to allow individuals to be able to eg erase personal data stored on a given vehicle after they are done using it. Complicated wrt timing - vehicle may be assigned to someone else, could use time range parameters 
+  * Driver Monitoring System (DMS) - ensure assessments as most do and not video/photos (higher bandwidth and cloud storage, plus increased privacy concerns) sent off the vehicle
+    * Facial recognition as a factor of authentication on smartphones is not far off to be available in vehicles - combined with Digital Key?
+      * Can also be used with the consent pairing
+  * Any biometrics should not be stored on the vehicle, purged on rentals and strong encryption on personally owned vehicles
+
 2024-02-08
 * Administrivia
   * Need to select chairs, Ted filling in initially. We should have two or more for better coverage
