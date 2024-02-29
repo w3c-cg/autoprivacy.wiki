@@ -8,6 +8,10 @@ Discussion of a few OEM and where they seem to be in their thinking
 
 Privacy Profile (on web and smartphone) idea
 
+Need to work collectively on an argument (whitepaper and/or pitch deck) to OEM on the problems around privacy to persuade them towards a better solution for the industry. Suggest using github wiki to crowd source editing from this group, start with outline. Comprised of business and legal arguments along with potential technical solution description. It may be useful to get some initial feedback before working on PoC in COVESA.
+
+A workshop series, once a month recorded for review/catchup, with individual proposals based on their solution including discussion on how to combine them to create a cohesive ecosystem. Participants in this group should reach out to other efforts, get them to work with us.
+
 2024-02-22
 
 Mostly a continuation of privacy profile idea and outreach
