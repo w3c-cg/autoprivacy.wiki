@@ -1,3 +1,12 @@
+2024-02-29
+
+Summary of activity to date, automotive industry, overwhelmed with change EV, AV, connected vehicles, data services... 
+
+OEM response to eg Proxy Re-Encryption so far has been seeing it as "overkill" and wanting to keep it simple, need to convince them the thinking is flawed and a common (across OEM), complete solution is essential.
+
+Discussion of a few OEM and where they seem to be in their thinking
+
+Privacy Profile (on web and smartphone) idea
 
 2024-02-22
 
