@@ -1,3 +1,8 @@
+
+2024-02-22
+
+Mostly a continuation of privacy profile idea and outreach
+
 2024-02-15
 * Administrivia 
   * Ted filling in as chair, willing to continue or step aside as group prefers. Will send email to group mailing list to choose chairs. Asked Ansgar if he is willing to be a co-chair and described modest time demand.
