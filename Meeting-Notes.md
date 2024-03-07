@@ -1,3 +1,13 @@
+2024-03-07
+
+We focused on FCC input on the Safe Connection Act, OEM perspective and starting on a best practices document in addition to the privacy profile idea.
+
+The response deadline to the FCC letter to the industry has concluded, [asking explicitly for telcos and auto manufacturers to provide comment](https://docs.fcc.gov/public/attachments/DOC-399695A1.pdf) in addition to the public comments received regarding the Safe Connection Act.
+
+They can be accessed through the [FCC’s Electronic Comment Filing System](https://www.fcc.gov/ecfs/search/search-filings/results?q=(Supporting%20Survivors%20of%20Domestic%20and%20Sexual%20Violence)) by searching in the FCC’s proceeding, Supporting Survivors of Domestic and Sexual Violence, Docket No. WC 22-238.
+
+Outcome is unclear for any decision on moving forward on enforcement actions or potential exception for auto manufacturers, timeline likely would be August or September if not sooner.
+
 2024-02-29
 
 Summary of activity to date, automotive industry, overwhelmed with change EV, AV, connected vehicles, data services... 
