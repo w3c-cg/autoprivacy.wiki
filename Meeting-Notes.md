@@ -1,3 +1,11 @@
+2024-03-14
+
+Philippe's presentation of 360andme solution
+
+Ted reports on conversation with GM, OEM hesitation to go with Web ID for profile [COVESA Common Vehicle Interfaces - Profile Use Cases](https://wiki.covesa.global/display/WIK4/Common+Vehicle+Interfaces+-+Use+Cases)
+
+Ansgar report 
+
 2024-03-07
 
 We focused on FCC input on the Safe Connection Act, OEM perspective and starting on a best practices document in addition to the privacy profile idea.
