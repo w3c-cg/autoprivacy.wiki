@@ -21,7 +21,7 @@ GDPR, CPAA
 * Oversight, certification (cf ISO27001, ) of trusted third parties
 * Consent management
 ** Needs to take a user experience (UX) centric approach - ease of use
-*** Privacy profile (independent of OEM
+*** Privacy profile (independent of OEM)
 ** What data collected by whom, shared with which parties for what purpose
 ** Clear lay terminology on types of data and specific purpose - no blanket statements
 ** Clear revocation 
