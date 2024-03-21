@@ -3,12 +3,19 @@
 Logistics and start of recommendations outline
 
 Asked to contribute to counter argument against OEMs as custodians of data instead of trusted third parties
+
 Anomaly detect across vehicles by third parties (more sets of eyes) can alert probes, compromises, potential sleeper vehicles
+
 OEMs have positioned themselves as custodian/guardian to protect security and privacy
+
 Individuals and fleets are cross brand
+
 Higher end cars tend to have better privacy - privacy is not a luxury solely for the rich
+
 Chinese vehicles entering the market is raising concern about trusting OEM alone with data
+
 FCC effort to get control over connected vehicle data transmission - apply the same ban used for regulating other communications to protect people from stalking
+
 No major data breech to date - a matter of when not if
 
 
