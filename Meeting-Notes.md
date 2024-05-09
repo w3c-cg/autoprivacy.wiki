@@ -1,3 +1,9 @@
+2024-04/05
+
+Canceled a couple calls due to conference conflicts
+Primarily discussing slides for an automotive privacy architecture workshop to be hosted by COVESA with goal of launching a more robust activity
+
+
 2024-03-27
 
 Logistics and start of recommendations outline
